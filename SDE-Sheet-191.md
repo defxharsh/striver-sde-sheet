@@ -19,7 +19,7 @@ This tracker follows the current **191-question / 27-section** Striver SDE Sheet
 6. [Stock Buy and Sell](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) [ x ]
 
 ## Day 2: Arrays Part-II (6)
-7. [Rotate Matrix](https://leetcode.com/problems/rotate-image/) [ ]
+7. [Rotate Matrix](https://leetcode.com/problems/rotate-image/) [ x ]
 8. [Merge Overlapping Subintervals](https://leetcode.com/problems/merge-intervals/) [ ]
 9. [Merge Two Sorted Arrays Without Extra Space](https://leetcode.com/problems/merge-sorted-array/) [ ]
 10. [Find the Duplicate in an Array of N+1 Integers](https://leetcode.com/problems/find-the-duplicate-number/) [ ]
