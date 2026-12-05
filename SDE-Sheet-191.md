@@ -151,7 +151,7 @@ This tracker follows the current **191-question / 27-section** Striver SDE Sheet
 106. [Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) [ x ]
 107. [Morris Inorder Traversal](https://www.google.com/search?q=Morris+Inorder+Traversal+Striver) [ x ]
 108. [Morris Preorder Traversal](https://www.google.com/search?q=Morris+Preorder+Traversal+Striver) [ x ]
-109. [Left View](https://www.google.com/search?q=Left+View+Binary+Tree+Striver) [ ]
+109. [Left View](https://www.google.com/search?q=Left+View+Binary+Tree+Striver) [ x ]
 110. [Bottom View](https://www.google.com/search?q=Bottom+View+Binary+Tree+Striver) [ ]
 111. [Top View](https://www.google.com/search?q=Top+View+Binary+Tree+Striver) [ ]
 112. [Preorder/Inorder/Postorder Single Traversal](https://www.google.com/search?q=preorder+inorder+postorder+single+traversal+Striver) [ ]
