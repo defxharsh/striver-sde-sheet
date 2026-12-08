@@ -160,7 +160,7 @@ This tracker follows the current **191-question / 27-section** Striver SDE Sheet
 115. [Maximum Width](https://leetcode.com/problems/maximum-width-of-binary-tree/) [ ]
 
 ## Day 18: Binary Tree Part-II (8)
-116. [Level Order / Spiral](https://leetcode.com/problems/binary-tree-level-order-traversal/) [ ]
+116. [Level Order / Spiral](https://leetcode.com/problems/binary-tree-level-order-traversal/) [ x ]
 117. [Height](https://leetcode.com/problems/maximum-depth-of-binary-tree/) [ x ]
 118. [Diameter](https://leetcode.com/problems/diameter-of-binary-tree/) [ x ] ⭐
 119. [Height-Balanced Tree](https://leetcode.com/problems/balanced-binary-tree/) [ ]
