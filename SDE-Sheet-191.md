@@ -27,7 +27,7 @@ This tracker follows the current **191-question / 27-section** Striver SDE Sheet
 12. [Inversion of Array](https://www.google.com/search?q=Inversion+of+Array+Striver+SDE+Sheet) [ ]
 
 ## Day 3: Arrays Part-III (6)
-13. [Search in a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) [ ]
+13. [Search in a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) [ x ]
 14. [Pow(x, n)](https://leetcode.com/problems/powx-n/) [ x ]
 15. [Majority Element (>N/2)](https://leetcode.com/problems/majority-element/) [ x ]
 16. [Majority Element (>N/3)](https://leetcode.com/problems/majority-element-ii/) [ ]
