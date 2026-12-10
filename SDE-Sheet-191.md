@@ -23,7 +23,7 @@ This tracker follows the current **191-question / 27-section** Striver SDE Sheet
 8. [Merge Overlapping Subintervals](https://leetcode.com/problems/merge-intervals/) [ x ]
 9. [Merge Two Sorted Arrays Without Extra Space](https://leetcode.com/problems/merge-sorted-array/) [ ]
 10. [Find the Duplicate in an Array of N+1 Integers](https://leetcode.com/problems/find-the-duplicate-number/) [ x ]
-11. [Repeat and Missing Number](https://www.google.com/search?q=Repeat+and+Missing+Number+Striver+SDE+Sheet) [ ]
+11. [Repeat and Missing Number](https://www.google.com/search?q=Repeat+and+Missing+Number+Striver+SDE+Sheet) [ x ]
 12. [Inversion of Array](https://www.google.com/search?q=Inversion+of+Array+Striver+SDE+Sheet) [ ]
 
 ## Day 3: Arrays Part-III (6)
