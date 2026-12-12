@@ -31,7 +31,7 @@ This tracker follows the current **191-question / 27-section** Striver SDE Sheet
 14. [Pow(x, n)](https://leetcode.com/problems/powx-n/) [ x ]
 15. [Majority Element (>N/2)](https://leetcode.com/problems/majority-element/) [ x ]
 16. [Majority Element (>N/3)](https://leetcode.com/problems/majority-element-ii/) [ x ]
-17. [Grid Unique Paths](https://leetcode.com/problems/unique-paths/) [ ]
+17. [Grid Unique Paths](https://leetcode.com/problems/unique-paths/) [ x ]
 18. [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) [ ]
 
 ## Day 4: Arrays Part-IV (6)
