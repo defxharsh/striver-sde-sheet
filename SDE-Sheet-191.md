@@ -248,7 +248,7 @@ This tracker follows the current **191-question / 27-section** Striver SDE Sheet
 
 ## Day 27: Trie (7)
 185. [Implement Trie](https://leetcode.com/problems/implement-trie-prefix-tree/) [ x ]
-186. [Implement Trie-2](https://www.google.com/search?q=Implement+Trie+2+Striver) [ ]
+186. [Implement Trie-2](https://www.google.com/search?q=Implement+Trie+2+Striver) [ x ]
 187. [Longest String with All Prefixes](https://www.google.com/search?q=Longest+String+with+All+Prefixes+Striver) [ ]
 188. [Number of Distinct Substrings](https://www.google.com/search?q=Number+of+Distinct+Substrings+Striver) [ ]
 189. [Power Set](https://leetcode.com/problems/subsets/) [ ]
