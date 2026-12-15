@@ -237,7 +237,7 @@ This tracker follows the current **191-question / 27-section** Striver SDE Sheet
 176. [Matrix Chain Multiplication](https://www.google.com/search?q=Matrix+Chain+Multiplication+Striver) [ ]
 
 ## Day 26: Dynamic Programming Part-II (8)
-177. [Minimum Sum Path](https://leetcode.com/problems/minimum-path-sum/) [ ]
+177. [Minimum Sum Path](https://leetcode.com/problems/minimum-path-sum/) [ x ]
 178. [Coin Change](https://leetcode.com/problems/coin-change/) [ ] ⭐
 179. [Subset Sum](https://www.google.com/search?q=Subset+Sum+Striver) [ x ]
 180. [Rod Cutting](https://www.google.com/search?q=Rod+Cutting+Striver) [ ]
