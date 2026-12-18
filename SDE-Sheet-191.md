@@ -127,7 +127,7 @@ This tracker follows the current **191-question / 27-section** Striver SDE Sheet
 88. [Rotten Oranges](https://leetcode.com/problems/rotting-oranges/) [ ]
 89. [Stock Span Problem](https://www.google.com/search?q=Stock+Span+Problem+Striver) [ ]
 90. [Maximum of Minimums of Every Window Size](https://www.google.com/search?q=Maximum+of+Minimums+Every+Window+Striver) [ ]
-91. [Celebrity Problem](https://www.google.com/search?q=Celebrity+Problem+Striver) [ ]
+91. [Celebrity Problem](https://www.google.com/search?q=Celebrity+Problem+Striver) [ x ]
 
 ## Day 15: String (6)
 92. [Reverse Words](https://leetcode.com/problems/reverse-words-in-a-string/) [ ]
