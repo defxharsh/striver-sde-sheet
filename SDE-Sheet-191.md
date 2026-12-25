@@ -35,7 +35,7 @@ This tracker follows the current **191-question / 27-section** Striver SDE Sheet
 18. [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) [ ]
 
 ## Day 4: Arrays Part-IV (6)
-19. [2-Sum Problem](https://leetcode.com/problems/two-sum/) [ ]
+19. [2-Sum Problem](https://leetcode.com/problems/two-sum/) [ x ]
 20. [4-Sum Problem](https://leetcode.com/problems/4sum/) [ ]
 21. [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) [ ]
 22. [Largest Subarray with 0 Sum](https://www.google.com/search?q=Largest+Subarray+with+0+Sum+Striver) [ ]
