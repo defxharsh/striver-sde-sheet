@@ -37,7 +37,7 @@ This tracker follows the current **191-question / 27-section** Striver SDE Sheet
 ## Day 4: Arrays Part-IV (6)
 19. [2-Sum Problem](https://leetcode.com/problems/two-sum/) [ x ]
 20. [4-Sum Problem](https://leetcode.com/problems/4sum/) [ x ]
-21. [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) [ ]
+21. [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) [ x ]
 22. [Largest Subarray with 0 Sum](https://www.google.com/search?q=Largest+Subarray+with+0+Sum+Striver) [ ]
 23. [Count Subarrays with Given XOR K](https://www.google.com/search?q=Count+Subarrays+with+XOR+K+Striver) [ ]
 24. [Longest Substring Without Repeat](https://leetcode.com/problems/longest-substring-without-repeating-characters/) [ ]
